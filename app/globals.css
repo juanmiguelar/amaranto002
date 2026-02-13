@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #f97415;
+  --color-primary-dark: #d15e0e;
+  --color-primary-light: #fed7aa;
+  --color-background-light: #f8f7f5;
+  --color-background-dark: #23170f;
+  --color-warm-beige: #FED7AA;
+  --color-soft-beige: #FFF7ED;
+  --color-text-main: #4a3c31;
+  --color-text-muted: #7c6a5a;
+
+  /* Font families */
+  --font-display: var(--font-inter), "Inter", sans-serif;
+  --font-heading: var(--font-poppins), "Poppins", sans-serif;
+
+  /* Border radius */
+  --radius-DEFAULT: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 9999px;
+}
+
+/* Hide scrollbar utility */
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-background-light text-gray-800 font-display antialiased;
+  }
+
+  .dark body {
+    @apply bg-background-dark text-gray-100;
+  }
+
+  ::selection {
+    @apply bg-primary/30;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}

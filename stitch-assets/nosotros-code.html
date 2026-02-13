@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nosotros - Amaranto Infantil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f97415",
+                        "primary-dark": "#d85e0b",
+                        "secondary": "#F59E0B", // Mustard
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                        "beige-warm": "#FED7AA", // Specifically requested for story section
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .dark .glass-header {
+            background: rgba(35, 23, 15, 0.9);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-100 antialiased selection:bg-primary/30">
+<!-- Sticky Header -->
+<header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-gray-100 dark:border-white/5 transition-all duration-300">
+<div class="max-w-md mx-auto px-6 h-16 flex items-center justify-between">
+<!-- Logo (Simulated with text/icon for this exercise as requested "Orange logo") -->
+<div class="flex items-center gap-2">
+<span class="text-primary material-icons text-3xl">local_florist</span>
+<span class="text-primary font-bold text-xl tracking-tight">Amaranto</span>
+</div>
+<!-- Mobile Menu Icon -->
+<button class="text-gray-600 dark:text-gray-300 hover:text-primary transition-colors">
+<span class="material-icons text-2xl">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content Wrapper for Mobile -->
+<main class="pt-16 max-w-md mx-auto min-h-screen bg-white dark:bg-background-dark shadow-xl overflow-hidden relative">
+<!-- Hero Section -->
+<section class="relative w-full h-[450px] flex items-end overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Warm photo of mother and child smiling" class="w-full h-full object-cover" data-alt="Warm photo of mother and child smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUpl9xruMeWNtp1ER3Pg7rJS3I2AkJM32vf9n5hocly4sub0LYQyzONGnnfcJPmxAlR7u6c5SQevYZcqqCjvv1wO5nEy6utPC2b5rbIBx7IThsv7cl9GqxP9DUMHbFnfoBlElR2W-BTJHTaoQpj6RWsgzwWTmS9iCIsaLSbkJw46XRJ6pIs4AOAzCmX_cPWMpsTXFUtdxbjMtPWwyfbguiBgP-QUCmWMxQxBl51dJulqxIu6zlgTFmqcBv5YlV-VXJwwodSzvW3jM"/>
+<!-- Gradient Overlay for Readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 p-8 pb-10 w-full text-center">
+<span class="inline-block px-3 py-1 mb-3 text-xs font-medium tracking-wider text-white uppercase bg-primary/80 rounded-full backdrop-blur-sm">
+                    Sobre Nosotros
+                </span>
+<h1 class="text-3xl font-bold text-white leading-tight drop-shadow-sm">
+                    Nuestra Misión: Acompañarte con Amor
+                </h1>
+<p class="mt-2 text-white/90 text-sm font-light">Nutrición consciente para el futuro de Costa Rica</p>
+</div>
+</section>
+<!-- Story Section (Requested: Light Beige #FED7AA Background) -->
+<section class="bg-orange-100 dark:bg-orange-900/30 px-6 py-10">
+<div class="prose prose-orange dark:prose-invert max-w-none">
+<h2 class="text-2xl font-bold text-primary mb-6">Nuestra Historia</h2>
+<div class="space-y-4">
+<p class="text-[18px] leading-relaxed text-gray-800 dark:text-gray-200 font-normal">
+                        Amaranto nació del deseo profundo de transformar la alimentación infantil en Costa Rica. Creemos que cada bocado cuenta y que la nutrición es el primer acto de amor que podemos ofrecer a nuestros hijos.
+                    </p>
+<p class="text-[18px] leading-relaxed text-gray-800 dark:text-gray-200 font-normal">
+                        Desde nuestros inicios en una pequeña cocina familiar, hemos crecido manteniendo intacta nuestra esencia: ingredientes reales, sin procesados y llenos de cariño.
+                    </p>
+<p class="text-[18px] leading-relaxed text-gray-800 dark:text-gray-200 font-normal">
+                        Hoy, somos una familia extendida que acompaña a padres y madres en la maravillosa aventura de criar niños sanos y felices.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="px-6 py-12 bg-white dark:bg-background-dark">
+<div class="text-center mb-10">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">Conoce al Equipo</h2>
+<p class="text-gray-500 dark:text-gray-400 mt-2 text-sm">Profesionales comprometidos con tu familia</p>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-8">
+<!-- Team Member 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 mb-3 relative">
+<img alt="Professional woman smiling in office" class="w-full h-full rounded-full object-cover border-4 border-background-light dark:border-gray-800 shadow-md" data-alt="Professional woman smiling in office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqwtVN8fptB1YnYtK_oWhi9_bkzAfIru1X96TBcTmgvDmoqANJOrEunu6dwyBTjzHxPdwxlhcRfUT2yC2qioG1pLj_s9ZiYcQIMnstWN5AtssSp2rrl273zAdA167Dtmaf_g0DZx1_Z2g3Z4SJnIc8svTGmXiLzW7iSPidJHYpCzzG42Ro9QxkGR8rnersiduKS9FCRWosSJNPKxY2k4lljs9Yle2X92FyG8qLM4dtvLNtZVKgNHPH9k6Z6L8s0QIDYxfL8XIs5WU"/>
+</div>
+<h3 class="font-bold text-gray-900 dark:text-white">Dra. Ana Solís</h3>
+<span class="text-sm font-medium text-secondary mt-1">Nutricionista Pediátrica</span>
+</div>
+<!-- Team Member 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 mb-3 relative">
+<img alt="Man in casual business attire smiling" class="w-full h-full rounded-full object-cover border-4 border-background-light dark:border-gray-800 shadow-md" data-alt="Man in casual business attire smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_a4ZfpStK9hMzulxniy1lnUCt3-MmVnSf1W47cgl2Z4fMQn389gHftbZhmL2ocwjasdRQSh-cqMRnIGQzRo2x3JNOOE9QoXQdoZlsaOIJ212WQJsmh0tq0bZkF0ovXC-Okq_1TeYJr_YGC2degqyKr4etNZs1sHNU4RFn6Ui3um0XEcuJ7rk9pjHUpWMmny8eQxAuzPCRw863_i2sR7CQAotm8b0rR7-FKgFU-ba0nNCmjdOzdfa9lq36dTByaMnQKxjjLdSQxbo"/>
+</div>
+<h3 class="font-bold text-gray-900 dark:text-white">Carlos Méndez</h3>
+<span class="text-sm font-medium text-secondary mt-1">Chef Ejecutivo</span>
+</div>
+<!-- Team Member 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 mb-3 relative">
+<img alt="Young woman looking friendly" class="w-full h-full rounded-full object-cover border-4 border-background-light dark:border-gray-800 shadow-md" data-alt="Young woman looking friendly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIT6fJnIKBUYTe03YfDOHiL6pkbtY-EVXd7UsSICmxHLU7CZXXYOSiVXRyxv9iy75Ab8YrrNapUF2X9yMwEE07GrYYHQSJD6tvwF_qmbfYeTn_8ejKZbO5YLYkZYBkHA2GVKpMqrSBTgy5A2OU4LFyp_wFyEKHPxQCKo_tS1r3nb8KQ_7FiTyXtILquURAnMoa5-GMlPlGSDkOEopP9VZWhu5iAzhaaduM-sUJ3zgXnjkvrVzoSA7Jt3lYajj_fdbguGMPrHXMXOg"/>
+</div>
+<h3 class="font-bold text-gray-900 dark:text-white">Sofía Vargas</h3>
+<span class="text-sm font-medium text-secondary mt-1">Especialista en Lactancia</span>
+</div>
+<!-- Team Member 4 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 mb-3 relative">
+<img alt="Man in suit smiling confident" class="w-full h-full rounded-full object-cover border-4 border-background-light dark:border-gray-800 shadow-md" data-alt="Man in suit smiling confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV5CTS_KvyiRcXzWb30Z0R5MFiv_8rnYTCtchIi3u5lOyoCYqDPkrG1C-NfE_A6za9ZPPxMQxdw_MXkj7pj_Hn0xDZ63QPoO_gfVt1zQY_MGSDeYpgbJTGFNj26rAVGHwVmnOgzSwmcfm442ZhB_ieVqvJHhqvbyUzhfkMe39pdkBG9D-JSXodpeF10NtNtPk0a9dSF1x4VUqQ4uGJmH9PZbt6gxrcGHFXYAlnFJ9uQBrqfACEESWTAIk1utRBF4mPUX5BtRXW07s"/>
+</div>
+<h3 class="font-bold text-gray-900 dark:text-white">Dr. Luis Mora</h3>
+<span class="text-sm font-medium text-secondary mt-1">Pediatra</span>
+</div>
+</div>
+</section>
+<!-- Quote Block -->
+<section class="px-6 py-8">
+<div class="relative bg-primary/10 dark:bg-primary/5 rounded-xl p-8 text-center border border-primary/20">
+<!-- Decorative quote icons -->
+<span class="absolute top-4 left-4 text-primary/20 text-4xl leading-none font-serif">“</span>
+<h3 class="text-xl md:text-2xl font-semibold text-primary italic leading-relaxed">
+                    Trabajamos con corazón, amor y respeto.
+                </h3>
+<span class="absolute bottom-4 right-4 text-primary/20 text-4xl leading-none font-serif rotate-180">“</span>
+</div>
+</section>
+<!-- Certifications & Bottom Section -->
+<section class="px-6 pt-6 pb-24 bg-background-light dark:bg-background-dark/50 border-t border-gray-100 dark:border-gray-800">
+<div class="flex flex-col items-center">
+<span class="text-xs uppercase tracking-widest text-gray-500 mb-4 font-semibold">Certificados y Aprobados</span>
+<div class="flex items-center justify-center gap-8 text-gray-400 dark:text-gray-500">
+<!-- Icon: Baby -->
+<div class="flex flex-col items-center gap-1 group">
+<svg class="group-hover:text-primary transition-colors" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M9 12h.01"></path><path d="M15 12h.01"></path><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"></path><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.8 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.8A9 9 0 0 1 19 6.3z"></path></svg>
+<span class="text-[10px] uppercase">Seguro</span>
+</div>
+<!-- Icon: Heart -->
+<div class="flex flex-col items-center gap-1 group">
+<svg class="group-hover:text-primary transition-colors" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+<span class="text-[10px] uppercase">Amor</span>
+</div>
+<!-- Icon: Medal/Award -->
+<div class="flex flex-col items-center gap-1 group">
+<svg class="group-hover:text-primary transition-colors" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+<span class="text-[10px] uppercase">Calidad</span>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center text-gray-400 text-xs">
+                © 2024 Amaranto Infantil. <br/>Todos los derechos reservados.
+            </div>
+</section>
+</main>
+<!-- WhatsApp Floating Action Button -->
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#20bd5a] hover:scale-105 transition-all duration-200" href="#">
+<svg fill="none" height="30" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+</a>
+</body></html>
