@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Amaranto - Servicios y Contacto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f97415",
+                        "primary-light": "#fed7aa", // From user prompt request for beige
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for horizontal scrolling if needed */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-display antialiased selection:bg-primary selection:text-white">
+<!-- Mobile Container (Simulating iOS Viewport) -->
+<div class="max-w-md mx-auto min-h-screen relative shadow-2xl bg-white dark:bg-[#1a110a] overflow-hidden">
+<!-- Header -->
+<header class="absolute top-0 left-0 right-0 z-50 px-6 py-6 flex justify-between items-center bg-white/80 dark:bg-[#1a110a]/80 backdrop-blur-md sticky top-0">
+<div class="flex items-center gap-2">
+<!-- Abstract Logo Representation -->
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white font-bold text-lg">A</div>
+<span class="font-bold text-xl tracking-tight text-gray-900 dark:text-white">Amaranto</span>
+</div>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons text-gray-600 dark:text-gray-300">menu</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="pt-4 pb-24">
+<!-- Hero / Intro -->
+<section class="px-6 mb-8 mt-4 text-center">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-3">Cuidando el futuro, <span class="text-primary">paso a paso.</span></h1>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm">Acompañamiento integral en nutrición materno-infantil para criar niños sanos y felices.</p>
+</section>
+<!-- Services Section -->
+<section class="px-6 mb-10">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">Nuestros Servicios</h2>
+<span class="text-xs text-primary font-semibold">Ver todo</span>
+</div>
+<div class="space-y-4">
+<!-- Card 1: Lactancia -->
+<div class="group bg-orange-50 dark:bg-gray-800 rounded-xl p-5 border border-orange-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-full bg-white dark:bg-gray-700 flex items-center justify-center shadow-sm text-primary mb-3">
+<span class="material-icons">child_friendly</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-primary/10 dark:bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-icons text-sm">arrow_forward</span>
+</button>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-1">Asesoría en Lactancia</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mb-3 line-clamp-2">Apoyo profesional para lograr una lactancia exitosa y sin dolor desde el primer día.</p>
+</div>
+<!-- Card 2: Alimentación -->
+<div class="group bg-white dark:bg-gray-800 rounded-xl p-5 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-full bg-orange-50 dark:bg-gray-700 flex items-center justify-center shadow-sm text-primary mb-3">
+<span class="material-icons">restaurant_menu</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-300 flex items-center justify-center">
+<span class="material-icons text-sm">arrow_forward</span>
+</button>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-1">Alimentación Complementaria</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mb-3 line-clamp-2">Introducción de sólidos, método BLW y manejo de selectividad alimentaria.</p>
+</div>
+<!-- Card 3: Acompañamiento -->
+<div class="group bg-white dark:bg-gray-800 rounded-xl p-5 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-all">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-full bg-orange-50 dark:bg-gray-700 flex items-center justify-center shadow-sm text-primary mb-3">
+<span class="material-icons">volunteer_activism</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-300 flex items-center justify-center">
+<span class="material-icons text-sm">arrow_forward</span>
+</button>
+</div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-1">Crianza y Acompañamiento</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mb-3 line-clamp-2">Guía empática para padres primerizos, sueño infantil y rutinas saludables.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials Carousel -->
+<section class="mb-10 py-8 bg-orange-50/50 dark:bg-gray-800/30">
+<div class="px-6 mb-4">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">Historias de Mamás</h2>
+</div>
+<!-- Snap scrolling container -->
+<div class="flex overflow-x-auto snap-x snap-mandatory px-6 gap-4 pb-4 scrollbar-hide">
+<!-- Testimonial 1 -->
+<div class="snap-center shrink-0 w-[280px] bg-white dark:bg-[#1a110a] p-6 rounded-2xl shadow-sm border border-orange-100 dark:border-gray-700 relative">
+<span class="material-icons text-4xl text-primary/20 absolute top-4 right-4">format_quote</span>
+<p class="text-gray-600 dark:text-gray-300 italic text-sm mb-4">"Gracias a Amaranto, la lactancia dejó de ser dolorosa. Ahora disfruto cada momento con mi bebé Leo."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+<img alt="Portrait of a smiling mother holding her baby" class="w-full h-full object-cover" data-alt="Close up portrait of smiling mother holding baby" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYYsOwkauo11tPyJNw6UZDPj9KTO5VIV8-m6qovLQ20opPEz47nXNnP7fXRMPXxQhYFtNrLx_dbnyureKJ-D1HuPBa0ybprH7g5AZCa0O8mZpTL2VQpcqO2ciBsb9TVUre51SuVMTFi2ajan3uJLUKEpHLC2oY0JI0LxUe2-g0D-nzC4hDqdTJHEChorOdybrk1QectJFxROP9sOjGK69swQ30-VbSTClwNkFbsYGnhvC82Uo6WCSwl3ZZt5oe9Vx00AMFmf-kHcM"/>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">María González</p>
+<p class="text-xs text-primary">Mamá de Leo</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="snap-center shrink-0 w-[280px] bg-white dark:bg-[#1a110a] p-6 rounded-2xl shadow-sm border border-orange-100 dark:border-gray-700 relative">
+<span class="material-icons text-4xl text-primary/20 absolute top-4 right-4">format_quote</span>
+<p class="text-gray-600 dark:text-gray-300 italic text-sm mb-4">"Increíble la paciencia y el amor con el que nos explicaron el inicio de la alimentación complementaria."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+<img alt="Portrait of a father with his toddler" class="w-full h-full object-cover" data-alt="Portrait of a father smiling with toddler on shoulders" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGWJJfdmBWRaRTGkwzS0P1CK58H2xn9PfFB_pNvMLL8g02IImSguZBh5K4pbjCn2hlvUSaF3UUZIYuFpnjcfOVHEMBikslY6SAlZH1VEj8m-n8b3J_wAI16JUPhWmKPFm-ZVEX-sFBrWUUTzeH2tpz0i0R6H5P-cg_2hFGMJWQSdKqEsXH0-dLWIGWH49vkROF4mFYneiJwDBLKRim4p6FNeJnFP_aUDx_S6stGF9bsDX0HkXBazBnVFPtz_t1xgp86D41fdyKuQs"/>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">Carlos Ruiz</p>
+<p class="text-xs text-primary">Papá de Sofi</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="snap-center shrink-0 w-[280px] bg-white dark:bg-[#1a110a] p-6 rounded-2xl shadow-sm border border-orange-100 dark:border-gray-700 relative">
+<span class="material-icons text-4xl text-primary/20 absolute top-4 right-4">format_quote</span>
+<p class="text-gray-600 dark:text-gray-300 italic text-sm mb-4">"Me sentí escuchada y comprendida. El taller de sueño nos devolvió las noches tranquilas."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
+<img alt="Portrait of a mother hugging her child" class="w-full h-full object-cover" data-alt="Warm portrait of mother hugging child outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0vSpLeHWDBuhU2M2z30dbR4-SiK1a0RDIZhIcyYvvUGCaPUdxI2Ue4iuLzyya0MYH015HXzwhSyLmOmaqobPX0ZQlD9Wfoce2eX1FGU-9cyg_BCF3rYCTteEQ7BZ5ptuMIdfBucETcBZeFyvGysUmKAYGKgV-92tvuMLNWlTK5rRDqkOSYUPWl3fJU3ebq1DflLyG05wt4mdNY1oYz-Ncx25bYlfWouXWQYTWZJlIzeLnTCLkws3OfFNuQ0LW8f7DPsQ3HZH1JWQ"/>
+</div>
+<div>
+<p class="text-sm font-bold text-gray-900 dark:text-white">Ana Vargas</p>
+<p class="text-xs text-primary">Mamá de Javi</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog Grid Section -->
+<section class="px-6 mb-10">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Blog &amp; Recursos</h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Article 1 -->
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Baby grabbing a piece of broccoli" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Baby hand grabbing broccoli floret on tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf7tjY7vcnScVzyx5XOue4-ja7GkiM99_ulvoNDgGxR3eF7RK3osaudhNRrqVKsVYPn2j3tVqqrh36mrhyfdNw9wujEPs-rqxdL7yPWqEAro7KBsFF_y8oV-1ONE2igmw2fpZPvLIjqt_hb__axiZICT4yoZcAqSt7DOkSHJI2-csQcZmdhhL2uFafsXVXRhG_JkcaH5Pi9daCaAmA9rUUzSCvjHzkDBN2YKXjETDpsrc-4Rg9FQMngY1Mon3QrDoh-R7NGqpXf2g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-white/90 dark:bg-gray-900/90 backdrop-blur px-2 py-1 rounded-full text-[10px] font-bold text-primary uppercase tracking-wide">#BLW</span>
+</div>
+<h3 class="text-sm font-bold text-gray-900 dark:text-white leading-tight">5 mitos sobre el BLW que debes olvidar</h3>
+</div>
+<!-- Article 2 -->
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Mother breastfeeding newborn in soft light" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Mother breastfeeding newborn in gentle natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdtbL-fVdfNt7CtgOPCzNkcu80Q4TfoXhbx7bTqUt__Z-zu0pSjOlmCGN2-e-NtUjG66uH26Ig1Se3IsClQ2g9dvVj_SvZdrf0I0GAl5kOv0gAMthn7JZb9O-lAXj8hJkXY2_nLzG9YGgz1L6mZOQmrpabD4rIr4oclpi9AO3xBRlFpRqvf7rnK0ghp7UUGxLbjq7ap5C-KoKCgnx5r_LXJ-dMuPDWgMkcauOmFCv4VUmvRnqys-arY2e9SUVtEmC8O-LmRO38NvM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-white/90 dark:bg-gray-900/90 backdrop-blur px-2 py-1 rounded-full text-[10px] font-bold text-primary uppercase tracking-wide">#Lactancia</span>
+</div>
+<h3 class="text-sm font-bold text-gray-900 dark:text-white leading-tight">Crisis de lactancia: ¿Qué son y cómo superarlas?</h3>
+</div>
+</div>
+<button class="w-full mt-4 py-3 text-sm font-medium text-primary border border-primary/30 rounded-lg hover:bg-primary/5 transition-colors">
+                    Ver todos los artículos
+                </button>
+</section>
+<!-- Contact Section -->
+<section class="px-6 pb-6">
+<div class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 overflow-hidden">
+<div class="p-6 bg-primary text-white">
+<h2 class="text-xl font-bold mb-2">Hablemos</h2>
+<p class="text-white/90 text-sm">¿Tienes dudas sobre la alimentación de tu bebé? Escríbenos.</p>
+</div>
+<div class="p-6">
+<form class="space-y-4">
+<div>
+<label class="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1" for="name">Tu Nombre</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm focus:ring-primary focus:border-primary placeholder:text-gray-400" id="name" placeholder="Ej: Ana Rodríguez" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1" for="whatsapp">WhatsApp</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm focus:ring-primary focus:border-primary placeholder:text-gray-400" id="whatsapp" placeholder="+506 8888-8888" type="tel"/>
+</div>
+<div>
+<label class="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1" for="message">Mensaje</label>
+<textarea class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm focus:ring-primary focus:border-primary placeholder:text-gray-400" id="message" placeholder="Hola, me gustaría agendar una cita..." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-orange-600 text-white font-semibold py-3 rounded-lg shadow-md transition-colors flex items-center justify-center gap-2" type="button">
+<span>Enviar Mensaje</span>
+<span class="material-icons text-sm">send</span>
+</button>
+</form>
+<div class="mt-8">
+<p class="text-xs font-medium text-gray-500 mb-3 uppercase tracking-wider">Ubicación</p>
+<div class="relative w-full h-40 rounded-xl overflow-hidden shadow-sm group cursor-pointer">
+<!-- Map Image Placeholder -->
+<img alt="Map of San Ramon Costa Rica location" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Map view showing streets of San Ramon Costa Rica" data-location="San Ramón, Costa Rica" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVGSBJUmKLHWSXgCiov960zOx92ISyIwaa9lv3nrQFhzEagHWkaby27XpqZfOX_SQjJkd0BCrH-iUgha0ryqzwdhLVTyPfDHepP5ReMrPk0oCxJW_PCcCiLsO8XcQIF88nk8qDvwIY99cgZ4bOfKR9W8YnbyYQPVkteEo37-NETAYxFfgTDk3cBFLWXOga06I_rUiJSxwmbu-iwVagLl0a7Mi7hxD7nsI-iemyB6J-Gccb8xui-f2d5Nrmfmx6_Kk-3BEtBE8dZ_k"/>
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+<div class="absolute bottom-3 left-3 bg-white/95 dark:bg-gray-900/95 backdrop-blur px-3 py-2 rounded-lg shadow-sm flex items-center gap-2">
+<span class="material-icons text-primary text-sm">place</span>
+<span class="text-xs font-bold text-gray-800 dark:text-white">San Ramón, Alajuela</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-6 right-6 z-40 bg-[#25D366] hover:bg-[#20bd5a] text-white w-14 h-14 rounded-full shadow-lg shadow-green-900/20 flex items-center justify-center transition-transform hover:scale-110 active:scale-95" href="#">
+<!-- Simple WhatsApp Icon using SVG -->
+<svg fill="currentColor" height="28" viewbox="0 0 24 24" width="28">
+<path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zM12.05 20.21c-1.5 0-2.96-.39-4.27-1.15l-.3-.17-3.15.83.84-3.07-.19-.3c-.82-1.3-1.26-2.79-1.26-4.34 0-4.48 3.64-8.12 8.12-8.12 2.17 0 4.21.85 5.74 2.39 1.53 1.53 2.38 3.56 2.38 5.74 0 4.48-3.65 8.12-8.13 8.12z"></path>
+<path d="M16.53 14.15c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.63.79-.77.95-.14.16-.29.18-.52.06-.24-.12-1.02-.38-1.94-1.2-1.42-1.27-2.38-2.84-2.66-3.32-.28-.48-.03-.73.21-.97.22-.22.48-.57.72-.85.08-.1.11-.18.17-.29.06-.12.03-.22-.02-.31-.04-.08-.47-1.13-.64-1.55-.17-.41-.35-.35-.48-.36l-.41-.01c-.14 0-.37.05-.56.26-.19.21-.74.72-.74 1.76s.76 2.05.86 2.18c.11.13 1.49 2.27 3.61 3.19.5.22.9.35 1.21.45.51.16.98.14 1.35.08.41-.06 1.43-.58 1.63-1.15.2-.56.2-.1.05-1.15-.06-.06-.12-.23-.24-.35z"></path>
+</svg>
+</a>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#150d08] border-t border-gray-100 dark:border-gray-800 py-8 px-6 text-center">
+<div class="flex justify-center items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-white text-xs font-bold">A</div>
+<span class="font-bold text-gray-900 dark:text-white">Amaranto</span>
+</div>
+<div class="flex justify-center gap-6 mb-6">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-icons text-xl">facebook</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<!-- Instagram Icon SVG -->
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.069-4.85.069-3.204 0-3.584-.012-4.849-.069-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-icons text-xl">email</span></a>
+</div>
+<p class="text-[10px] text-gray-500">© 2023 Amaranto Infantil. San Ramón, Costa Rica.<br/>Todos los derechos reservados.</p>
+</footer>
+</div>
+</body></html>
